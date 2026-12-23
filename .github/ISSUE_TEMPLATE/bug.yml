@@ -1,0 +1,49 @@
+name: Something went wrong
+description: The program stopped, did the wrong thing, or refused something harmless
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This is public.** Take out names, project names, folder paths and keys, and do not attach anything from `runs/` or `work/`.
+
+        Did the guard let through something it should have refused? Please [report it privately](https://github.com/dheikari/persistent-opus/security/advisories/new) instead.
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: What did the program say?
+      description: The message in the terminal, or the few lines of REPORT.md that matter.
+      render: text
+  - type: dropdown
+    id: system
+    attributes:
+      label: Computer
+      options:
+        - Windows
+        - Mac
+    validations:
+      required: true
+  - type: textarea
+    id: versions
+    attributes:
+      label: Versions
+      description: Run these three in the persistent-opus folder and paste what they show.
+      placeholder: |
+        git log -1 --format=%h
+        claude --version
+        node --version
+    validations:
+      required: true
+  - type: checkboxes
+    id: private
+    attributes:
+      label: Private things
+      options:
+        - label: I have taken out everything private
+          required: true

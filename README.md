@@ -18,7 +18,8 @@
   <a href="#usage">Usage</a> &bull;
   <a href="#what-it-may-and-may-not-do">Safety</a> &bull;
   <a href="#settings">Settings</a> &bull;
-  <a href="#troubleshooting">Troubleshooting</a>
+  <a href="#troubleshooting">Troubleshooting</a> &bull;
+  <a href="#contributing">Contributing</a>
 </p>
 
 <p align="center">
@@ -303,11 +304,12 @@ persistent-opus/
 └── test/                  # the tests, and the stand-in for Claude
 ```
 
-## Security reports
+## Contributing
 
-Found a way past the guard? Please report it through
-[GitHub's private vulnerability reporting](https://github.com/dheikari/persistent-opus/security/advisories/new), not in
-a public issue. Leave out your own transcripts and anything private.
+Bug reports, small fixes and clearer instructions are welcome, and so is hearing how it went on a Mac. See
+[CONTRIBUTING.md](CONTRIBUTING.md) and the [code of conduct](CODE_OF_CONDUCT.md).
+
+Found a way past the guard? Please report it privately, as [SECURITY.md](SECURITY.md) explains, not in a public issue.
 
 ---
 

@@ -1,0 +1,14 @@
+name: An idea, a question or how it went
+description: Suggest something, ask something, or tell how it worked for you (Mac users especially)
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This is public.** Take out names, project names, folder paths and keys, and do not attach anything from `runs/` or `work/`.
+  - type: textarea
+    id: text
+    attributes:
+      label: Your idea, question or experience
+      description: For an idea, say what you were trying to do. For an experience, say whether you use Windows or a Mac.
+    validations:
+      required: true
