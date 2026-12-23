@@ -67,7 +67,7 @@ test('runner', { concurrency: 10, timeout: 180000 }, async (t) => {
       assert.deepEqual(git(s.repo, 'log', '--format=%s', '-2', 'persistent/t1-demo').trim().split('\n'), ['Add c.txt', 'Add b.txt']);
       assert.match(s.report(), /demo: finished/); assert.match(s.report(), /Add b\.txt/); assert.ok(!s.has('running.lock'));
       const [a, b] = s.calls(); assert.deepEqual(a.leaked, []); assert.equal(a.advisorOff, '1'); assert.match(a.prompt, /Build the thing/); assert.equal(a.args[a.args.indexOf('--model') + 1], 'claude-opus-5-6');
-      assert.ok(a.args.includes('--session-id')); assert.ok(!b.args.includes('--resume')); assert.equal(fs.realpathSync(a.cwd), fs.realpathSync(s.wt));
+      assert.ok(a.args.includes('--session-id')); assert.ok(!b.args.includes('--resume')); assert.equal(fs.realpathSync.native(a.cwd), fs.realpathSync.native(s.wt));
       // The guard is wired in, blocks when it breaks, and its command line works in a real shell.
       const [hook] = a.settings.hooks.PreToolUse[0].hooks; assert.equal(a.settings.hooks.PreToolUse[0].matcher, '*'); assert.equal(hook.onFailure, 'block');
       const g = spawnSync(hook.command, { shell: true, encoding: 'utf8', input: JSON.stringify({ tool_name: 'Bash', tool_input: { command: 'git push' }, cwd: s.wt }), env: { ...process.env, PERSISTENT_WORKTREE: s.wt, PERSISTENT_RUNDIR: s.dir } });
