@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 120" role="img" aria-label="Persistent Opus: a purple infinity symbol">
+  <defs>
+    <linearGradient id="purple" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6d28d9"/>
+      <stop offset="0.5" stop-color="#a78bfa"/>
+      <stop offset="1" stop-color="#7c3aed"/>
+    </linearGradient>
+  </defs>
+  <path d="M120 60C100 32 82 18 60 18A42 42 0 0 0 60 102C82 102 100 88 120 60C140 32 158 18 180 18A42 42 0 0 1 180 102C158 102 140 88 120 60Z" fill="none" stroke="url(#purple)" stroke-width="15" stroke-linejoin="round"/>
+</svg>

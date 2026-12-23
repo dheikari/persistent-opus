@@ -1,0 +1,14 @@
+{
+  "name": "persistent-opus",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Keeps Claude Code working through a list of jobs while you sleep, and waits out the usage limit.",
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node persistent-opus.mjs",
+    "stop": "node persistent-opus.mjs stop",
+    "test": "node --test test/lib.test.mjs test/runner.test.mjs",
+    "test:faults": "node test/planted-faults.mjs"
+  }
+}

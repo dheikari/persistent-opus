@@ -1,0 +1,9 @@
+# Private: your settings, your tasks, full transcripts and copies of your projects.
+/config.json
+/tasks/*
+!/tasks/example.md
+/runs/
+/work/
+/running.lock
+/STOP
+.DS_Store

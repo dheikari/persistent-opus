@@ -1,0 +1,9 @@
+{
+  "stopAt": "07:00",
+  "jobs": [
+    {
+      "repo": "~/projects/my-app",
+      "task": "tasks/my-app.md"
+    }
+  ]
+}
